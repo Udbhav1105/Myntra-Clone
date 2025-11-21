@@ -1,0 +1,195 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@100&display=swap");
+
+html {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: Assistant, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto,
+    Helvetica, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  background: white;
+  height: 60px;
+  font-weight: 640;
+  font-size: 14px;
+  box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+}
+/* .container .flex .items-center img{
+  width: 51px;
+  margin-left: 60px;
+} */
+.items-center {
+  position: relative;
+  display: inline-block;
+}
+.dropitems {
+  padding: 20px;
+  display: none;
+  position: absolute;
+  background-color: white;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+.dropitems a{
+  color: black;
+  padding: 0;
+  text-decoration: none;
+  display: block;
+}
+/* .items-center:hover .dropitems {
+  display: flex;
+  flex-direction: column; 
+} */
+.flex a{
+  padding: 10px;
+  font-size: 14px;
+  text-decoration: none;
+  color: black;
+  text-transform: uppercase;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  margin-bottom: 10px;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  
+}
+.section1 .offer{
+  margin-top: 90px;
+  width: 95%;
+}
+.flex a:hover{
+  border-bottom: 5px solid  rgb(238, 0, 119);
+}
+.static-sidebar {
+  position: fixed;
+  bottom: 130px;
+  width: 44px;
+  height: 288px;
+  background-color: #535766;
+  z-index: 6;
+  color: #fff;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+.flexrightstick{
+  display: flex;
+  left: 0;
+  flex-direction: column;
+}
+.left img {
+  margin-left: 40px;
+  width: 55px;
+  height: 55px;
+}
+
+.rightBox {
+  display: flex;
+  margin: 12px;
+}
+
+.right {
+  padding: 10px;
+}
+
+nav {
+  position: fixed;
+}
+
+.container {
+  padding: 8px;
+}
+
+nav ul li {
+  padding: 5px;
+  font-size: 14px;
+  margin-left: 8px;
+  margin-right: 8px;
+  list-style-type: none;
+}
+
+.shadow {
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.search {
+  float: left;
+  font-size: 14px;
+  height: 20px;
+  width: 35vw;
+  line-height: 24px;
+  color: #696e79;
+  box-sizing: content-box;
+  padding: 8px 10px 10px;
+  margin-left: 30px;
+  outline: 0;
+  border: 1px solid #f5f5f6;
+  border-radius: 0 4px 4px 0;
+  border-left: 0;
+  background: #f5f5f6;
+}
+
+.section1 {
+  background: #f2f2f2;
+}
+
+.homeImg {
+  width: 95vw;
+  display: block;
+  margin-top: 30px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.bar1,
+.bar2,
+.bar3 {
+  width: 100%;
+  display: block;
+}
+
+.items-3,
+.my-cat {
+  width: 100%;
+}
+
+.items-title {
+  text-transform: uppercase;
+  color: #3e4152;
+  letter-spacing: 0.15em;
+  font-size: 1.8em;
+  margin: 50px 0 10px 30px;
+  max-height: 5em;
+  font-weight: 700;
+}
+
+.images {
+  display: inline-block;
+  width: 168px;
+  height: auto;
+}
+
+.image-container {
+  width: 100%;
+  justify-content: space-between;
+}
+
+footer {
+  padding: 23px;
+  text-align: center;
+  box-shadow: rgb(0 0 0 / 24%) 0px 3px 8px;
+}
+
+.social-links .img4{
+  display: flex;
+}

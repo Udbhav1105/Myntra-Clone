@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>myntra.com</title>
+    <link rel="stylesheet" href="login.css" />
+    <link rel="stylesheet" href="mens.css">
+  </head>
+  <body>
+    <div class="header sticky">
+      <div>
+        <a href="index.html"
+          ><img
+            src="logo.png"
+        /></a>
+      </div>
+      <div class="categories">
+        <ul>
+          <li class="dropdown-content1">
+            <a href="mens.html">Men</a>
+          </li>
+          <li class="dropdown-content2"><a href="womens.html">Women</a></li>
+          <li class="dropdown-content3"><a href="">Kids</a></li>
+          <li class="dropdown-content4"><a href="">Home & Living</a></li>
+          <li class="dropdown-content5"><a href="">Beauty</a></li>
+        </ul>
+      </div>
+
+      <!-- Search Div -->
+      <div class="search-div">
+        <img
+          id="searchpng"
+          src="https://image.flaticon.com/icons/png/128/49/49116.png"
+          alt=""
+        />
+
+        <input type="text" placeholder="Search for products, brands and more" />
+      </div>
+
+      <div class="nav-last">
+        <div>
+          <a href="">
+            <img
+              id="svg"
+              src="https://www.svgrepo.com/show/198180/user-profile.svg"
+              alt=""
+            />
+          </a>
+
+          <div>Profile</div>
+        </div>
+
+        <div>
+          <a href="">
+            <img
+              id="svg"
+              src="https://www.svgrepo.com/show/14970/heart.svg"
+              alt=""
+            />
+          </a>
+
+          <div>Wishlist</div>
+        </div>
+
+        <div>
+          <a href="">
+            <img
+              id="svg"
+              src="https://www.svgrepo.com/show/17522/bag.svg"
+              alt=""
+            />
+          </a>
+
+          <div>Bag</div>
+        </div>
+      </div>
+    </div>
+
+    <div id="loginbox">
+      <img
+        src="https://assets.myntassets.com/f_webp,dpr_1.5,q_60,w_400,c_limit,fl_progressive/assets/images/2021/7/14/1db28809-f3db-48b1-b303-d937716565661626257521634-Banner_Hamburger--2---1-.jpg"
+      />
+      <div class="loginbody">
+        <div class="loginheader">
+          Login <span id="smallheader">Or </span>Signup
+        </div>
+        <form id="login">
+          <input type="text" id="mobileno" placeholder="Mobile Number" /><br />
+          <input type="password" id="password" placeholder="Enter Password" />
+          <input type="button" id="submit" value="Continue" onclick=data()>
+        </form>
+        <p>
+          By continuing I agree to the<span class="smallhead">
+            Terms of Use </span
+          >&<span id="small"> Privacy Policy</span>
+        </p>
+        <p>Don't have account <span id="signupp"><a href="signin.html">Signup</span></p></a>
+        <div id="alert"></div>
+      </div>
+    </div>
+    <script>
+      function data(){
+        var a=document.getElementById("mobileno").value;
+        var b=document.getElementById("password").value;
+        if(a==" " || b==" "){
+          alert("Please fill all fields")
+        }
+        else if(a.length!=10){
+          alert("Enter valid number")
+        }
+        if(b.length<6){
+          alert("Invalid password")
+        }
+        // else{
+        //   alert("Successfully logged in")
+        // }
+      }
+    </script>
+  </body>
+</html>
